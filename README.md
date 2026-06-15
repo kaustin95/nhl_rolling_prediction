@@ -4,8 +4,8 @@ An automated NHL game prediction system that uses ELO ratings to calculate win p
 
 ## Features
 
-- **ELO Rating System**: Maintains team ELO ratings based on historical game results
-- **Win Probability Calculations**: Generates pregame win probabilities for upcoming matches
+- **ELO Rating System**: Maintains team ELO ratings based on historical game results (utilising 538 approach)
+- **Win Probability Calculations**: Generates pregame win probabilities for upcoming matches utilising ELO and bivariate poisson distributions 
 - **Derived Markets**: Calculates spreads and totals based on predicted outcomes
 - **Odds Comparison**: Fetches real betting odds from TheOddsAPI for comparison
 - **Automated Daily Updates**: Designed to run automatically via GitHub Actions
